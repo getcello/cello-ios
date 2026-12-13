@@ -6,6 +6,895 @@
     "children": [
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CelloSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "CelloSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UniformTypeIdentifiers",
+        "printedName": "UniformTypeIdentifiers",
+        "declKind": "Import",
+        "moduleName": "CelloSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CelloSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "CelloSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CelloSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "os.log",
+        "printedName": "os.log",
+        "declKind": "Import",
+        "moduleName": "CelloSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CelloSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CelloSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CelloSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "CelloSDK"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "CelloReferral",
+        "printedName": "CelloReferral",
+        "children": [
+          {
+            "kind": "TypeDecl",
+            "name": "Source",
+            "printedName": "Source",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "rawValue",
+                "printedName": "rawValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:8CelloSDK0A8ReferralV6SourceV8rawValueSSvp",
+                "mangledName": "$s8CelloSDK0A8ReferralV6SourceV8rawValueSSvp",
+                "moduleName": "CelloSDK",
+                "declAttributes": [
+                  "HasStorage",
+                  "AccessControl"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:8CelloSDK0A8ReferralV6SourceV8rawValueSSvg",
+                    "mangledName": "$s8CelloSDK0A8ReferralV6SourceV8rawValueSSvg",
+                    "moduleName": "CelloSDK",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Constructor",
+                "name": "init",
+                "printedName": "init(rawValue:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Source",
+                    "printedName": "CelloSDK.CelloReferral.Source",
+                    "usr": "s:8CelloSDK0A8ReferralV6SourceV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Constructor",
+                "usr": "s:8CelloSDK0A8ReferralV6SourceV8rawValueAESS_tcfc",
+                "mangledName": "$s8CelloSDK0A8ReferralV6SourceV8rawValueAESS_tcfc",
+                "moduleName": "CelloSDK",
+                "declAttributes": [
+                  "AccessControl"
+                ],
+                "init_kind": "Designated"
+              },
+              {
+                "kind": "Var",
+                "name": "universalLink",
+                "printedName": "universalLink",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Source",
+                    "printedName": "CelloSDK.CelloReferral.Source",
+                    "usr": "s:8CelloSDK0A8ReferralV6SourceV"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:8CelloSDK0A8ReferralV6SourceV13universalLinkAEvpZ",
+                "mangledName": "$s8CelloSDK0A8ReferralV6SourceV13universalLinkAEvpZ",
+                "moduleName": "CelloSDK",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "HasStorage",
+                  "AccessControl"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Source",
+                        "printedName": "CelloSDK.CelloReferral.Source",
+                        "usr": "s:8CelloSDK0A8ReferralV6SourceV"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:8CelloSDK0A8ReferralV6SourceV13universalLinkAEvgZ",
+                    "mangledName": "$s8CelloSDK0A8ReferralV6SourceV13universalLinkAEvgZ",
+                    "moduleName": "CelloSDK",
+                    "static": true,
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "pasteboard",
+                "printedName": "pasteboard",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Source",
+                    "printedName": "CelloSDK.CelloReferral.Source",
+                    "usr": "s:8CelloSDK0A8ReferralV6SourceV"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:8CelloSDK0A8ReferralV6SourceV10pasteboardAEvpZ",
+                "mangledName": "$s8CelloSDK0A8ReferralV6SourceV10pasteboardAEvpZ",
+                "moduleName": "CelloSDK",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "HasStorage",
+                  "AccessControl"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Source",
+                        "printedName": "CelloSDK.CelloReferral.Source",
+                        "usr": "s:8CelloSDK0A8ReferralV6SourceV"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:8CelloSDK0A8ReferralV6SourceV10pasteboardAEvgZ",
+                    "mangledName": "$s8CelloSDK0A8ReferralV6SourceV10pasteboardAEvgZ",
+                    "moduleName": "CelloSDK",
+                    "static": true,
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "code",
+                "printedName": "code",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Source",
+                    "printedName": "CelloSDK.CelloReferral.Source",
+                    "usr": "s:8CelloSDK0A8ReferralV6SourceV"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:8CelloSDK0A8ReferralV6SourceV4codeAEvpZ",
+                "mangledName": "$s8CelloSDK0A8ReferralV6SourceV4codeAEvpZ",
+                "moduleName": "CelloSDK",
+                "static": true,
+                "declAttributes": [
+                  "HasInitialValue",
+                  "HasStorage",
+                  "AccessControl"
+                ],
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Source",
+                        "printedName": "CelloSDK.CelloReferral.Source",
+                        "usr": "s:8CelloSDK0A8ReferralV6SourceV"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:8CelloSDK0A8ReferralV6SourceV4codeAEvgZ",
+                    "mangledName": "$s8CelloSDK0A8ReferralV6SourceV4codeAEvgZ",
+                    "moduleName": "CelloSDK",
+                    "static": true,
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Struct",
+            "usr": "s:8CelloSDK0A8ReferralV6SourceV",
+            "mangledName": "$s8CelloSDK0A8ReferralV6SourceV",
+            "moduleName": "CelloSDK",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "RawRepresentable",
+                "printedName": "RawRepresentable",
+                "children": [
+                  {
+                    "kind": "TypeWitness",
+                    "name": "RawValue",
+                    "printedName": "RawValue",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:SY",
+                "mangledName": "$sSY"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "code",
+            "printedName": "code",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8CelloSDK0A8ReferralV4codeSSvp",
+            "mangledName": "$s8CelloSDK0A8ReferralV4codeSSvp",
+            "moduleName": "CelloSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8CelloSDK0A8ReferralV4codeSSvg",
+                "mangledName": "$s8CelloSDK0A8ReferralV4codeSSvg",
+                "moduleName": "CelloSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "destination",
+            "printedName": "destination",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8CelloSDK0A8ReferralV11destinationSSSgvp",
+            "mangledName": "$s8CelloSDK0A8ReferralV11destinationSSSgvp",
+            "moduleName": "CelloSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8CelloSDK0A8ReferralV11destinationSSSgvg",
+                "mangledName": "$s8CelloSDK0A8ReferralV11destinationSSSgvg",
+                "moduleName": "CelloSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "campaignId",
+            "printedName": "campaignId",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8CelloSDK0A8ReferralV10campaignIdSSSgvp",
+            "mangledName": "$s8CelloSDK0A8ReferralV10campaignIdSSSgvp",
+            "moduleName": "CelloSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8CelloSDK0A8ReferralV10campaignIdSSSgvg",
+                "mangledName": "$s8CelloSDK0A8ReferralV10campaignIdSSSgvg",
+                "moduleName": "CelloSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "referrerFirstName",
+            "printedName": "referrerFirstName",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8CelloSDK0A8ReferralV17referrerFirstNameSSSgvp",
+            "mangledName": "$s8CelloSDK0A8ReferralV17referrerFirstNameSSSgvp",
+            "moduleName": "CelloSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8CelloSDK0A8ReferralV17referrerFirstNameSSSgvg",
+                "mangledName": "$s8CelloSDK0A8ReferralV17referrerFirstNameSSSgvg",
+                "moduleName": "CelloSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "url",
+            "printedName": "url",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.URL?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "URL",
+                    "printedName": "Foundation.URL",
+                    "usr": "s:10Foundation3URLV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8CelloSDK0A8ReferralV3url10Foundation3URLVSgvp",
+            "mangledName": "$s8CelloSDK0A8ReferralV3url10Foundation3URLVSgvp",
+            "moduleName": "CelloSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Foundation.URL?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "URL",
+                        "printedName": "Foundation.URL",
+                        "usr": "s:10Foundation3URLV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8CelloSDK0A8ReferralV3url10Foundation3URLVSgvg",
+                "mangledName": "$s8CelloSDK0A8ReferralV3url10Foundation3URLVSgvg",
+                "moduleName": "CelloSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "source",
+            "printedName": "source",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Source",
+                "printedName": "CelloSDK.CelloReferral.Source",
+                "usr": "s:8CelloSDK0A8ReferralV6SourceV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8CelloSDK0A8ReferralV6sourceAC6SourceVvp",
+            "mangledName": "$s8CelloSDK0A8ReferralV6sourceAC6SourceVvp",
+            "moduleName": "CelloSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Source",
+                    "printedName": "CelloSDK.CelloReferral.Source",
+                    "usr": "s:8CelloSDK0A8ReferralV6SourceV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8CelloSDK0A8ReferralV6sourceAC6SourceVvg",
+                "mangledName": "$s8CelloSDK0A8ReferralV6sourceAC6SourceVvg",
+                "moduleName": "CelloSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "isDeferred",
+            "printedName": "isDeferred",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8CelloSDK0A8ReferralV10isDeferredSbvp",
+            "mangledName": "$s8CelloSDK0A8ReferralV10isDeferredSbvp",
+            "moduleName": "CelloSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8CelloSDK0A8ReferralV10isDeferredSbvg",
+                "mangledName": "$s8CelloSDK0A8ReferralV10isDeferredSbvg",
+                "moduleName": "CelloSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "receivedAt",
+            "printedName": "receivedAt",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Date",
+                "printedName": "Foundation.Date",
+                "usr": "s:10Foundation4DateV"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8CelloSDK0A8ReferralV10receivedAt10Foundation4DateVvp",
+            "mangledName": "$s8CelloSDK0A8ReferralV10receivedAt10Foundation4DateVvp",
+            "moduleName": "CelloSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Date",
+                    "printedName": "Foundation.Date",
+                    "usr": "s:10Foundation4DateV"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8CelloSDK0A8ReferralV10receivedAt10Foundation4DateVvg",
+                "mangledName": "$s8CelloSDK0A8ReferralV10receivedAt10Foundation4DateVvg",
+                "moduleName": "CelloSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CelloReferral",
+                "printedName": "CelloSDK.CelloReferral",
+                "usr": "s:8CelloSDK0A8ReferralV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CelloReferral",
+                "printedName": "CelloSDK.CelloReferral",
+                "usr": "s:8CelloSDK0A8ReferralV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8CelloSDK0A8ReferralV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s8CelloSDK0A8ReferralV2eeoiySbAC_ACtFZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "notificationKey",
+            "printedName": "notificationKey",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8CelloSDK0A8ReferralV15notificationKeySSvpZ",
+            "mangledName": "$s8CelloSDK0A8ReferralV15notificationKeySSvpZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8CelloSDK0A8ReferralV15notificationKeySSvgZ",
+                "mangledName": "$s8CelloSDK0A8ReferralV15notificationKeySSvgZ",
+                "moduleName": "CelloSDK",
+                "static": true,
+                "implicit": true,
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:8CelloSDK0A8ReferralV",
+        "mangledName": "$s8CelloSDK0A8ReferralV",
+        "moduleName": "CelloSDK",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "UIKit",
         "printedName": "UIKit",
         "declKind": "Import",
@@ -751,6 +1640,62 @@
             "sugared_genericSig": "<Self where Self : CelloSDK.CelloDelegate>",
             "protocolReq": true,
             "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "celloDidReceiveReferral",
+            "printedName": "celloDidReceiveReferral(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CelloReferral",
+                "printedName": "CelloSDK.CelloReferral",
+                "usr": "s:8CelloSDK0A8ReferralV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8CelloSDK0A8DelegateP23celloDidReceiveReferralyyAA0aG0VF",
+            "mangledName": "$s8CelloSDK0A8DelegateP23celloDidReceiveReferralyyAA0aG0VF",
+            "moduleName": "CelloSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : CelloSDK.CelloDelegate>",
+            "sugared_genericSig": "<Self where Self : CelloSDK.CelloDelegate>",
+            "protocolReq": true,
+            "reqNewWitnessTableEntry": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "celloDidReceiveReferral",
+            "printedName": "celloDidReceiveReferral(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CelloReferral",
+                "printedName": "CelloSDK.CelloReferral",
+                "usr": "s:8CelloSDK0A8ReferralV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8CelloSDK0A8DelegatePAAE23celloDidReceiveReferralyyAA0aG0VF",
+            "mangledName": "$s8CelloSDK0A8DelegatePAAE23celloDidReceiveReferralyyAA0aG0VF",
+            "moduleName": "CelloSDK",
+            "genericSig": "<τ_0_0 where τ_0_0 : CelloSDK.CelloDelegate>",
+            "sugared_genericSig": "<Self where Self : CelloSDK.CelloDelegate>",
+            "declAttributes": [
+              "AccessControl"
+            ],
+            "isFromExtension": true,
             "funcSelfKind": "NonMutating"
           },
           {
@@ -1697,6 +2642,405 @@
               "AccessControl",
               "Available"
             ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "checkPasteboardForReferral",
+            "printedName": "checkPasteboardForReferral(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Bool) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8CelloSDK0A0C26checkPasteboardForReferral10completionyySbc_tFZ",
+            "mangledName": "$s8CelloSDK0A0C26checkPasteboardForReferral10completionyySbc_tFZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "intro_iOS": "14.0",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Available"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "handlePastedURL",
+            "printedName": "handlePastedURL(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8CelloSDK0A0C15handlePastedURLySb10Foundation0E0VFZ",
+            "mangledName": "$s8CelloSDK0A0C15handlePastedURLySb10Foundation0E0VFZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "makePasteControl",
+            "printedName": "makePasteControl(configuration:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIPasteControl",
+                "printedName": "UIKit.UIPasteControl",
+                "usr": "c:objc(cs)UIPasteControl"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIPasteControl.Configuration?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Configuration",
+                    "printedName": "UIKit.UIPasteControl.Configuration",
+                    "usr": "c:objc(cs)UIPasteControlConfiguration"
+                  }
+                ],
+                "hasDefaultArg": true,
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8CelloSDK0A0C16makePasteControl13configurationSo07UIPasteE0CSo0gE13ConfigurationCSg_tFZ",
+            "mangledName": "$s8CelloSDK0A0C16makePasteControl13configurationSo07UIPasteE0CSo0gE13ConfigurationCSg_tFZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "intro_iOS": "16.0",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "Custom",
+              "Available"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "readPasteboardForReferral",
+            "printedName": "readPasteboardForReferral(completion:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(Swift.Bool) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8CelloSDK0A0C25readPasteboardForReferral10completionyySbc_tFZ",
+            "mangledName": "$s8CelloSDK0A0C25readPasteboardForReferral10completionyySbc_tFZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "configure",
+            "printedName": "configure(productId:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8CelloSDK0A0C9configure9productIdySS_tFZ",
+            "mangledName": "$s8CelloSDK0A0C9configure9productIdySS_tFZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "handle",
+            "printedName": "handle(url:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "URL",
+                "printedName": "Foundation.URL",
+                "usr": "s:10Foundation3URLV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8CelloSDK0A0C6handle3urlSb10Foundation3URLV_tFZ",
+            "mangledName": "$s8CelloSDK0A0C6handle3urlSb10Foundation3URLV_tFZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "handle",
+            "printedName": "handle(userActivity:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSUserActivity",
+                "printedName": "Foundation.NSUserActivity",
+                "usr": "c:objc(cs)NSUserActivity"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8CelloSDK0A0C6handle12userActivitySbSo06NSUserE0C_tFZ",
+            "mangledName": "$s8CelloSDK0A0C6handle12userActivitySbSo06NSUserE0C_tFZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "handle",
+            "printedName": "handle(connectionOptions:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "ConnectionOptions",
+                "printedName": "UIKit.UIScene.ConnectionOptions",
+                "usr": "c:objc(cs)UISceneConnectionOptions"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8CelloSDK0A0C6handle17connectionOptionsSbSo017UISceneConnectionE0C_tFZ",
+            "mangledName": "$s8CelloSDK0A0C6handle17connectionOptionsSbSo017UISceneConnectionE0C_tFZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "intro_iOS": "13.0",
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult",
+              "Available"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "pendingReferral",
+            "printedName": "pendingReferral",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "CelloSDK.CelloReferral?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CelloReferral",
+                    "printedName": "CelloSDK.CelloReferral",
+                    "usr": "s:8CelloSDK0A8ReferralV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:8CelloSDK0A0C15pendingReferralAA0aD0VSgvpZ",
+            "mangledName": "$s8CelloSDK0A0C15pendingReferralAA0aD0VSgvpZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "CelloSDK.CelloReferral?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CelloReferral",
+                        "printedName": "CelloSDK.CelloReferral",
+                        "usr": "s:8CelloSDK0A8ReferralV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:8CelloSDK0A0C15pendingReferralAA0aD0VSgvgZ",
+                "mangledName": "$s8CelloSDK0A0C15pendingReferralAA0aD0VSgvgZ",
+                "moduleName": "CelloSDK",
+                "static": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "setReferralCode",
+            "printedName": "setReferralCode(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8CelloSDK0A0C15setReferralCodeySbSSFZ",
+            "mangledName": "$s8CelloSDK0A0C15setReferralCodeySbSSFZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl",
+              "DiscardableResult"
+            ],
+            "isFromExtension": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "clearPendingReferral",
+            "printedName": "clearPendingReferral()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:8CelloSDK0A0C20clearPendingReferralyyFZ",
+            "mangledName": "$s8CelloSDK0A0C20clearPendingReferralyyFZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "declAttributes": [
+              "Final",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
             "funcSelfKind": "NonMutating"
           }
         ],
@@ -3660,6 +5004,55 @@
         "children": [
           {
             "kind": "Var",
+            "name": "CelloDidReceiveReferral",
+            "printedName": "CelloDidReceiveReferral",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Name",
+                "printedName": "Foundation.NSNotification.Name",
+                "usr": "c:@T@NSNotificationName"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:So18NSNotificationNamea8CelloSDKE0C18DidReceiveReferralABvpZ",
+            "mangledName": "$sSo18NSNotificationNamea8CelloSDKE0C18DidReceiveReferralABvpZ",
+            "moduleName": "CelloSDK",
+            "static": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isFromExtension": true,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Name",
+                    "printedName": "Foundation.NSNotification.Name",
+                    "usr": "c:@T@NSNotificationName"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:So18NSNotificationNamea8CelloSDKE0C18DidReceiveReferralABvgZ",
+                "mangledName": "$sSo18NSNotificationNamea8CelloSDKE0C18DidReceiveReferralABvgZ",
+                "moduleName": "CelloSDK",
+                "static": true,
+                "implicit": true,
+                "isFromExtension": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
             "name": "CelloWidgetDidOpen",
             "printedName": "CelloWidgetDidOpen",
             "children": [
@@ -3977,6 +5370,146 @@
   },
   "ConstValues": [
     {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/LinkCenter.swift",
+      "kind": "StringLiteral",
+      "offset": 447,
+      "length": 14,
+      "value": "\"so.cello.sdk\""
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/LinkCenter.swift",
+      "kind": "StringLiteral",
+      "offset": 473,
+      "length": 7,
+      "value": "\"links\""
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/LinkCenter.swift",
+      "kind": "BooleanLiteral",
+      "offset": 576,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/LinkResolver.swift",
+      "kind": "IntegerLiteral",
+      "offset": 529,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/PendingReferralStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 264,
+      "length": 2,
+      "value": "30"
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/PendingReferralStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 269,
+      "length": 2,
+      "value": "24"
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/PendingReferralStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 274,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/PendingReferralStore.swift",
+      "kind": "IntegerLiteral",
+      "offset": 279,
+      "length": 2,
+      "value": "60"
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/PendingReferralStore.swift",
+      "kind": "StringLiteral",
+      "offset": 308,
+      "length": 12,
+      "value": "\"links.json\""
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/PendingReferralStore.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3458,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/CelloLinkMatcher.swift",
+      "kind": "StringLiteral",
+      "offset": 197,
+      "length": 10,
+      "value": "\"cello.so\""
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/CelloLinkMatcher.swift",
+      "kind": "Array",
+      "offset": 250,
+      "length": 43,
+      "value": "[\"dev\", \"deli\", \"stage\", \"demo\", \"sandbox\"]"
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/CelloLinkMatcher.swift",
+      "kind": "IntegerLiteral",
+      "offset": 344,
+      "length": 3,
+      "value": "512"
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/CelloLinkMatcher.swift",
+      "kind": "IntegerLiteral",
+      "offset": 393,
+      "length": 1,
+      "value": "5"
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/CelloLinkMatcher.swift",
+      "kind": "StringLiteral",
+      "offset": 478,
+      "length": 85,
+      "value": "\"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-._~!$&'()*+,;=:@%\/?#\""
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/CelloReferral.swift",
+      "kind": "StringLiteral",
+      "offset": 299,
+      "length": 15,
+      "value": "\"universalLink\""
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/CelloReferral.swift",
+      "kind": "StringLiteral",
+      "offset": 372,
+      "length": 12,
+      "value": "\"pasteboard\""
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/CelloReferral.swift",
+      "kind": "StringLiteral",
+      "offset": 436,
+      "length": 6,
+      "value": "\"code\""
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/CelloReferral.swift",
+      "kind": "StringLiteral",
+      "offset": 810,
+      "length": 25,
+      "value": "\"CelloDidReceiveReferral\""
+    },
+    {
+      "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Links\/CelloReferral.swift",
+      "kind": "StringLiteral",
+      "offset": 906,
+      "length": 10,
+      "value": "\"referral\""
+    },
+    {
       "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/View\/CloseButton.swift",
       "kind": "FloatLiteral",
       "offset": 207,
@@ -4133,23 +5666,23 @@
     {
       "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Cello.swift",
       "kind": "StringLiteral",
-      "offset": 972,
+      "offset": 1032,
       "length": 20,
       "value": "\"CelloWidgetDidOpen\""
     },
     {
       "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Cello.swift",
       "kind": "StringLiteral",
-      "offset": 1056,
+      "offset": 1116,
       "length": 21,
       "value": "\"CelloWidgetDidClose\""
     },
     {
       "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Cello.swift",
       "kind": "StringLiteral",
-      "offset": 1148,
+      "offset": 1208,
       "length": 8,
-      "value": "\"0.16.1\""
+      "value": "\"0.17.0\""
     },
     {
       "filePath": "\/Users\/gitlab\/builds\/powerplay1\/mobile-ios\/CelloSDK\/Services\/Analytics.swift",

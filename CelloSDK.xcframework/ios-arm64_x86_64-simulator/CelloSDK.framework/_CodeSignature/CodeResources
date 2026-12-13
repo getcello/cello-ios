@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		gW/H5ya6jgP4oe3Bbm5h15bso+c=
+		+pIBWFIstfHBh/yhl1ikxOzTTBA=
 		</data>
 		<key>Headers/CelloSDK-Swift.h</key>
 		<data>
@@ -18,47 +18,47 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		v4UfuTgVkotcOW6VdhvkS81A5X0=
+		+zx6vS08e6BaWH3rBJiNl1B9IZg=
 		</data>
 		<key>Modules/CelloSDK.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		TdHtgZmyDqGfUBHWXUwUFBZpWgY=
+		D3jnGeITgVRhO9XT8jvxbx2sz78=
 		</data>
 		<key>Modules/CelloSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		3uTJhCn7E3Fm324SzyOuQ60l/CA=
+		1z7cIFPtqrmoYePJ2MzTo12l9bA=
 		</data>
 		<key>Modules/CelloSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		6qGPgeB2UdCmo9s8rPczFUcurZQ=
+		sHvMFSscA9rvN+LLtS+iBtz+Kyk=
 		</data>
 		<key>Modules/CelloSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		3uTJhCn7E3Fm324SzyOuQ60l/CA=
+		1z7cIFPtqrmoYePJ2MzTo12l9bA=
 		</data>
 		<key>Modules/CelloSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		kcQeZEQHl8fcqyHhqzmLDWAO638=
+		2LUDmhcTod+rnbPdUIOULHqE2JI=
 		</data>
 		<key>Modules/CelloSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		TdHtgZmyDqGfUBHWXUwUFBZpWgY=
+		D3jnGeITgVRhO9XT8jvxbx2sz78=
 		</data>
 		<key>Modules/CelloSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
-		crPzqi867hqJsmBfA7lrqKzObIU=
+		p86EYqEPxVCppcU9mVPeZuG0MBY=
 		</data>
 		<key>Modules/CelloSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<data>
-		kZGiC/NgvJn14w889NCVUiIpNaQ=
+		t2z3HpMP2869MNGU3sPt5eU1TsA=
 		</data>
 		<key>Modules/CelloSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<data>
-		crPzqi867hqJsmBfA7lrqKzObIU=
+		p86EYqEPxVCppcU9mVPeZuG0MBY=
 		</data>
 		<key>Modules/CelloSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		TEkC4wJizqjC6kLEYA4hZyiaQSM=
+		+fe2Pk8uJHRULgnFQKN3WnB1doc=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -75,7 +75,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			stElDX7Cg9cy6wcwJYMu4eQykO+nEt9MMwN8VZDlDVE=
+			tagb8T2vKQvn/p6+MSQy7IrESwlOmhtfPWeqVRQ3VqA=
 			</data>
 		</dict>
 		<key>Headers/CelloSDK-Swift.h</key>
@@ -96,70 +96,70 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			PIoGRmb2TWs42LWrTCiDUx54JxRjxK/W1DCxtH6fXdo=
+			IO7icNDpheYRXYLVScngwAppPw/M9al4U5vgDxcyNgY=
 			</data>
 		</dict>
 		<key>Modules/CelloSDK.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XIx1SM+bRNCbuZryf0HEYbpntEd79esONbiQ1GFXyVo=
+			2gTo6hu5+5mQQyQq57O1F+NEYTk4yWAvMN1nuVrBrVY=
 			</data>
 		</dict>
 		<key>Modules/CelloSDK.swiftmodule/arm64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			NBpNIQhHtBGsEm5Njd17D3dwI6ffpas1uVijKQEv3l8=
+			daq0FmV02h2sfFQxGLrR+zf7v/fyNJfIG2pwdVv80xQ=
 			</data>
 		</dict>
 		<key>Modules/CelloSDK.swiftmodule/arm64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			XIx1SM+bRNCbuZryf0HEYbpntEd79esONbiQ1GFXyVo=
+			2gTo6hu5+5mQQyQq57O1F+NEYTk4yWAvMN1nuVrBrVY=
 			</data>
 		</dict>
 		<key>Modules/CelloSDK.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PlZOVJC+zdOw3YrcSkGtxXyeQe8ArxAEbtHn5KjMHic=
+			1sadbtiNCB6FCc9v03gT2y3hZPUsOWPPpkx7gudwnB0=
 			</data>
 		</dict>
 		<key>Modules/CelloSDK.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			PIoGRmb2TWs42LWrTCiDUx54JxRjxK/W1DCxtH6fXdo=
+			IO7icNDpheYRXYLVScngwAppPw/M9al4U5vgDxcyNgY=
 			</data>
 		</dict>
 		<key>Modules/CelloSDK.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			arMOf72HT0xvXPScf0+ilsfGDEtZ4I6N3QELCyaboqQ=
+			SwOpJ3RpoLnuHFgU1aiOYfl+GlpNnyGcpP/6t+eD5cQ=
 			</data>
 		</dict>
 		<key>Modules/CelloSDK.swiftmodule/x86_64-apple-ios-simulator.swiftdoc</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			gEpNnLWZvVVlMBvTNBh/SmpKhjJFGR2shktmPm2hiCY=
+			+9D2tfpjVOKag1kSZ/09GAhnZvESE9BJUSBSuAEWdZE=
 			</data>
 		</dict>
 		<key>Modules/CelloSDK.swiftmodule/x86_64-apple-ios-simulator.swiftinterface</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			arMOf72HT0xvXPScf0+ilsfGDEtZ4I6N3QELCyaboqQ=
+			SwOpJ3RpoLnuHFgU1aiOYfl+GlpNnyGcpP/6t+eD5cQ=
 			</data>
 		</dict>
 		<key>Modules/CelloSDK.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			EATzzW8FvVzUaOuevrzj8mfB4N4zDRJPGGKOGkgDiFo=
+			L3C/h4hrvVALtT/QzDzQErRZRFWCgEHN3R93VaEeN8Q=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

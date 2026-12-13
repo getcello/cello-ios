@@ -1,6 +1,6 @@
 // swift-interface-format-version: 1.0
 // swift-compiler-version: Apple Swift version 6.3.1 effective-5.10 (swiftlang-6.3.1.1.2 clang-2100.0.123.102)
-// swift-module-flags: -target arm64-apple-ios13.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name CelloSDK
+// swift-module-flags: -target arm64-apple-ios15.0-simulator -enable-objc-interop -enable-library-evolution -swift-version 5 -O -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -module-name CelloSDK
 // swift-module-flags-ignorable: -no-verify-emitted-module-interface -formal-cxx-interoperability-mode=off -interface-compiler-version 6.3.1
 @_exported import CelloSDK
 import DeveloperToolsSupport
@@ -8,10 +8,66 @@ import Foundation
 import Swift
 import SwiftUI
 import UIKit
+import UniformTypeIdentifiers
 import WebKit
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
+import os.log
+import os
+extension CelloSDK.Cello {
+  @available(iOS 14.0, *)
+  public static func checkPasteboardForReferral(completion: @escaping (Swift.Bool) -> Swift.Void)
+  @discardableResult
+  public static func handlePastedURL(_ url: Foundation.URL) -> Swift.Bool
+  @available(iOS 16.0, *)
+  @_Concurrency.MainActor public static func makePasteControl(configuration: UIKit.UIPasteControl.Configuration? = nil) -> UIKit.UIPasteControl
+  public static func readPasteboardForReferral(completion: @escaping (Swift.Bool) -> Swift.Void)
+}
+extension CelloSDK.CelloDelegate {
+  public func celloDidReceiveReferral(_ referral: CelloSDK.CelloReferral)
+}
+extension CelloSDK.Cello {
+  public static func configure(productId: Swift.String)
+  @discardableResult
+  public static func handle(url: Foundation.URL) -> Swift.Bool
+  @discardableResult
+  public static func handle(userActivity: Foundation.NSUserActivity) -> Swift.Bool
+  @available(iOS 13.0, *)
+  @discardableResult
+  public static func handle(connectionOptions: UIKit.UIScene.ConnectionOptions) -> Swift.Bool
+  public static var pendingReferral: CelloSDK.CelloReferral? {
+    get
+  }
+  @discardableResult
+  public static func setReferralCode(_ code: Swift.String) -> Swift.Bool
+  public static func clearPendingReferral()
+}
+public struct CelloReferral : Swift.Equatable {
+  public struct Source : Swift.Hashable, Swift.RawRepresentable {
+    public let rawValue: Swift.String
+    public init(rawValue: Swift.String)
+    public static let universalLink: CelloSDK.CelloReferral.Source
+    public static let pasteboard: CelloSDK.CelloReferral.Source
+    public static let code: CelloSDK.CelloReferral.Source
+    public typealias RawValue = Swift.String
+  }
+  public let code: Swift.String
+  public let destination: Swift.String?
+  public let campaignId: Swift.String?
+  public let referrerFirstName: Swift.String?
+  public let url: Foundation.URL?
+  public let source: CelloSDK.CelloReferral.Source
+  public let isDeferred: Swift.Bool
+  public let receivedAt: Foundation.Date
+  public static func == (a: CelloSDK.CelloReferral, b: CelloSDK.CelloReferral) -> Swift.Bool
+}
+extension Foundation.NSNotification.Name {
+  public static let CelloDidReceiveReferral: Foundation.Notification.Name
+}
+extension CelloSDK.CelloReferral {
+  public static let notificationKey: Swift.String
+}
 public enum SupportedLanguage : Swift.String {
   case en
   case de
@@ -34,6 +90,7 @@ public struct ProductUserDetails {
 public protocol CelloDelegate : AnyObject {
   func celloWidgetDidOpen()
   func celloWidgetDidClose()
+  func celloDidReceiveReferral(_ referral: CelloSDK.CelloReferral)
 }
 extension CelloSDK.CelloDelegate {
   public func celloWidgetDidOpen()
@@ -44,7 +101,10 @@ extension Foundation.NSNotification.Name {
   public static let CelloWidgetDidClose: Foundation.Notification.Name
 }
 @_hasMissingDesignatedInitializers public class Cello {
-  weak public static var delegate: (any CelloSDK.CelloDelegate)?
+  weak public static var delegate: (any CelloSDK.CelloDelegate)? {
+    get
+    set
+  }
   public var configuration: [Swift.String : Any]? {
     get
   }
